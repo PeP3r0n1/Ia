@@ -1,0 +1,200 @@
+/* ===========================
+   CONFIGURAÇÕES GERAIS
+=========================== */
+
+body{
+
+    margin:0;
+
+    background:#d9f2ff;
+
+    font-family:Arial, Helvetica, sans-serif;
+
+    text-align:center;
+
+}
+
+
+/* ===========================
+   CENÁRIO
+=========================== */
+
+#cenario{
+
+    width:900px;
+
+    height:450px;
+
+    margin:20px auto;
+
+    border:4px solid #333;
+
+    background:linear-gradient(#87CEEB 70%, #4CAF50 70%);
+
+    position:relative;
+
+    overflow:hidden;
+
+}
+
+
+/* ===========================
+   SOL
+=========================== */
+
+#sol{
+
+    width:80px;
+
+    height:80px;
+
+    background:yellow;
+
+    border-radius:50%;
+
+    position:absolute;
+
+    top:30px;
+
+    left:40px;
+
+}
+
+
+/* ===========================
+   PERSONAGEM
+=========================== */
+
+#personagem{
+
+    width:80px;
+
+    position:absolute;
+
+    left:380px;
+
+    top:250px;
+
+    transition:0.2s;
+
+}
+
+
+/* ===========================
+   ESCUDO
+=========================== */
+
+#escudo{
+
+    width:140px;
+
+    height:140px;
+
+    border:6px solid dodgerblue;
+
+    border-radius:50%;
+
+    position:absolute;
+
+    left:370px;
+
+    top:240px;
+
+    display:none;
+
+}
+
+
+/* ===========================
+   EXPLOSÃO
+=========================== */
+
+#explosao{
+
+    width:80px;
+
+    height:80px;
+
+    background:orange;
+
+    border-radius:50%;
+
+    position:absolute;
+
+    left:500px;
+
+    top:270px;
+
+    display:none;
+
+}
+
+
+/* ===========================
+   PAINEL
+=========================== */
+
+#painel{
+
+    width:300px;
+
+    margin:20px auto;
+
+    padding:15px;
+
+    background:white;
+
+    border-radius:10px;
+
+    box-shadow:0 0 10px rgba(0,0,0,.2);
+
+}
+
+
+/* Texto da IA */
+
+#classe{
+
+    color:#1565C0;
+
+    font-size:22px;
+
+    font-weight:bold;
+
+}
+
+#confianca{
+
+    color:#2E7D32;
+
+    font-weight:bold;
+
+}
+
+
+/* ===========================
+   WEBCAM
+=========================== */
+
+#camera{
+
+    margin-top:20px;
+
+}
+
+
+/* ===========================
+   BOTÕES
+=========================== */
+
+button{
+
+    padding:10px 20px;
+
+    margin:10px;
+
+    font-size:18px;
+
+    cursor:pointer;
+
+}

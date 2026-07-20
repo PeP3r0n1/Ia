@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Controle um Personagem com IA</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- TensorFlow -->
+    <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@latest/dist/tf.min.js"></script>
+
+    <!-- Teachable Machine -->
+    <script src="https://cdn.jsdelivr.net/npm/@teachablemachine/image@latest/dist/teachablemachine-image.min.js"></script>
+
+</head>
+
+<body>
+
+    <h1>🎮 Controle um Personagem com Inteligência Artificial</h1>
+
+    <p>
+        Treine um modelo na Teachable Machine e faça o personagem reagir aos seus gestos.
+    </p>
+
+    <!-- Área do jogo -->
+
+    <div id="cenario">
+
+        <!-- Sol -->
+        <div id="sol"></div>
+
+        <!-- Personagem -->
+        <img
+            id="personagem"
+            src="img/personagem.png"
+            width="50" height="100"
+            alt="Personagem">
+
+        <!-- Escudo -->
+        <div id="escudo"></div>
+
+        <!-- Explosão -->
+        <div id="explosao"></div>
+
+    </div>
+
+    <!-- Painel -->
+
+    <div id="painel">
+
+        <h2>Inteligência Artificial</h2>
+
+        <p>
+
+            Gesto:
+
+            <span id="classe">
+
+                Nenhum
+
+            </span>
+
+        </p>
+
+        <p>
+
+            Confiança:
+
+            <span id="confianca">
+
+                0%
+
+            </span>
+
+        </p>
+
+    </div>
+
+    <!-- Webcam -->
+
+    <!--<div id="camera"></div>-->
+    <div id="webcam-container"></div>
+
+    <!-- Botões para testar SEM IA -->
+
+    <h2>Teste</h2>
+
+    <button onclick="pular()">
+
+        👍 Pular
+
+    </button>
+
+    <button onclick="atacar()">
+
+        ✊ Atacar
+
+    </button>
+
+    <button onclick="defender()">
+
+        ✋ Defender
+
+    </button>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
